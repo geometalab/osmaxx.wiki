@@ -12,6 +12,8 @@
 
 ### poly
 
+osmosis --read-pbf file="$pbfinfile" --bounding-polygon file="$polyfile" --write-pbf file="$pbfoutfile"
+
 ## osmconvert
 
 ### Installation (Ubuntu)
