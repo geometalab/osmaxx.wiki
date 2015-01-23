@@ -4,6 +4,10 @@
 
 ## osmconvert
 
+### Installation (Ubuntu)
+
+`sudo apt-get install osmctools`
+
 ### bbox
 `osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf -o=$pbfoutfile`
 
