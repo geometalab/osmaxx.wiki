@@ -28,3 +28,4 @@
 
 - Sich selbst überschneidende Polygonlinie (wo wird das abgefangen?)
 - bbox über Datumsgrenze
+- Grenzüberlappende Linien, Relationen (osmconvert: Flächen) abschneiden oder behalten?
