@@ -4,4 +4,9 @@
 
 ## osmconvert
 
-`osmconvert infile.pbf -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf -o=outfile.pbf`
+`osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf -o=$pbfoutfile`
+
+# Zu klären
+
+- Sich selbst überschneidende Polygonlinie (wo wird das abgefangen?)
+- bbox über Datumsgrenze
