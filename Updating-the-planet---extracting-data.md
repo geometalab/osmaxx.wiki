@@ -8,6 +8,10 @@
 
 `sudo apt-get install osmosis`
 
+### bbox
+
+### poly
+
 ## osmconvert
 
 ### Installation (Ubuntu)
