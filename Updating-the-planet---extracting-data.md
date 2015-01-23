@@ -21,10 +21,10 @@
 `sudo apt-get install osmctools`
 
 ### bbox
-`osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf -o=$pbfoutfile`
+`osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile`
 
 ### poly
-`osmconvert $pbfinfile -B=$polyfile --out-pbf -o=$pbfoutfile`
+`osmconvert $pbfinfile -B=$polyfile --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile`
 
 # Zu klären
 
