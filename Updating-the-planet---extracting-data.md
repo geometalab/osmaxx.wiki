@@ -4,7 +4,11 @@
 
 ## osmconvert
 
+### bbox
 `osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf -o=$pbfoutfile`
+
+### poly
+`osmconvert $pbfinfile -B=$polyfile --out-pbf -o=$pbfoutfile`
 
 # Zu klären
 
