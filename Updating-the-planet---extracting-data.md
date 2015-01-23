@@ -2,6 +2,12 @@
 
 # Extracting data
 
+## osmosis
+
+### Installation (Ubuntu)
+
+`sudo apt-get install osmosis`
+
 ## osmconvert
 
 ### Installation (Ubuntu)
