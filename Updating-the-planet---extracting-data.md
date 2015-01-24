@@ -69,7 +69,7 @@ http://wiki.openstreetmap.org/wiki/User:Computerteddy#Software
 
 # Zu klären
 
-- Sich selbst überschneidende Polygonlinie (wo wird das abgefangen?)
+- Sich selbst überschneidende Polygonlinie (ok, oder muss es abgefangen werden)
 - bbox über Datumsgrenze
 - Grenzüberlappende Linien, Relationen (osmconvert: Flächen) abschneiden oder behalten?
 - Werden folgende Daten benötigt?
