@@ -63,6 +63,9 @@ Keine Unterstützung für .pbf / .o5m Dateien.
     time osmconvert switzerland-latest.osm.pbf -B=polygon.poly --out-pbf -o=osmconvert-out.pbf
 0m18
 
+# Aufschneidung in 1° Kacheln
+
+http://wiki.openstreetmap.org/wiki/User:Computerteddy#Software
 
 # Zu klären
 
