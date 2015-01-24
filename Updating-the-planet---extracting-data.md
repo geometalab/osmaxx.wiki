@@ -49,6 +49,7 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 ### Installation (Ubuntu)
 
 ```
+sudo apt-get install default-jdk ant
 git clone https://github.com/PedaB/mapsplit.git
 cd mapsplit
 ant
