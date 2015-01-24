@@ -74,6 +74,10 @@ Ein Verzeichnis zum Path hinzufügen: https://unix.stackexchange.com/questions/2
     time osmosis --read-pbf file="switzerland-latest.osm.pbf" --bounding-polygon file="polygon.poly" --write-pbf file="osmosis-out.pbf"
 1m05
 
+### osmconvert bbox
+
+### osmconvert poly
+
 ### mapsplit poly
     time ./mapsplit -v -Xmx1200M ../test/switzerland-latest.osm.pbf ../test/mapsplit-out.osm.pbf -p=../test/polygon.poly -s=12000000,800000,300000
 heap size error
