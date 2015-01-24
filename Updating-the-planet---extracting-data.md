@@ -67,6 +67,8 @@ Ein Verzeichnis zum Path hinzufügen: https://unix.stackexchange.com/questions/2
 
 ## Benchmarks
 
+### osmosis poly
+
 ### mapsplit poly
     time ./mapsplit -v -Xmx1200M ../test/switzerland-latest.osm.pbf ../test/mapsplit-out.osm.pbf -p=../test/polygon.poly -s=12000000,800000,300000
 grösser 3m50
