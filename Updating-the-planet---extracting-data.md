@@ -32,6 +32,10 @@
 
 Keine Unterstützung für .pbf / .o5m Dateien.
 
+### Installation (Ubuntu)
+
+???
+
 ### bbox
 
 `<$osminfile ./osmchange -b=$minlon,$minlat,$maxlon,$maxlat >$osmoutfile`
@@ -39,6 +43,20 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 ### poly
 
 `<$osminfile ./osmchange -B=$polyfile >$osmoutfile`
+
+## mapsplit
+
+### Installation (Ubuntu)
+
+???
+
+### bbox
+
+???
+
+### poly
+
+`mapsplit $pbfinfile $pbfoutfile -p=$polyfile`
 
 # Zu klären
 
