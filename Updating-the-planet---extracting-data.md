@@ -45,15 +45,6 @@ Keine Unterstützung für .pbf / .o5m Dateien.
     <$osminfile ./osmchange -B=$polyfile >$osmoutfile
 
 
-
-### bbox
-
-???
-
-### poly
-
-    mapsplit [-v] [-Xmx4G] $pbfinfile $pbfoutfile -p=$polyfile [-s=40000000,5000000,2000000]
-
 ## Benchmarks
 
 ### osmosis bbox
