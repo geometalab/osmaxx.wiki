@@ -63,7 +63,7 @@ Ein Verzeichnis zum Path hinzufügen: https://unix.stackexchange.com/questions/2
 
 ### poly
 
-    mapsplit [-v] [-Xmx4G] $pbfinfile $pbfoutfile -p=$polyfile -s=40000000,5000000,2000000
+    mapsplit [-v] [-Xmx4G] $pbfinfile $pbfoutfile -p=$polyfile [-s=40000000,5000000,2000000]
 
 
 # Zu klären
