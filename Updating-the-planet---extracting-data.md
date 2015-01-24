@@ -75,6 +75,8 @@ Ein Verzeichnis zum Path hinzufügen: https://unix.stackexchange.com/questions/2
 1m05
 
 ### osmconvert bbox
+    time osmconvert switzerland-latest.osm.pbf -b=7,46,8,47 --out-pbf -o=osmconvert-out.pbf
+0m10
 
 ### osmconvert poly
 
