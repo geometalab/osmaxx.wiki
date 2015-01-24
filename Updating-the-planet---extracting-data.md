@@ -96,3 +96,4 @@ grösser 3m50
 - Werden folgende Daten benötigt?
   - Autor
   - Erstellungsdatum
+  - Versionsnummer
