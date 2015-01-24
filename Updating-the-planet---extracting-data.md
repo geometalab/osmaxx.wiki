@@ -55,6 +55,8 @@ cd mapsplit
 ant
 ```
 
+Ein Verzeichnis zum Path hinzufügen: https://unix.stackexchange.com/questions/26047/how-to-correctly-add-a-path-to-path
+
 ### bbox
 
 ???
