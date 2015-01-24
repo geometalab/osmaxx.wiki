@@ -48,7 +48,11 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 
 ### Installation (Ubuntu)
 
-???
+```
+git clone https://github.com/PedaB/mapsplit.git
+cd mapsplit
+ant
+```
 
 ### bbox
 
