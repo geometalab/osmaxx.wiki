@@ -67,13 +67,18 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 
 http://wiki.openstreetmap.org/wiki/User:Computerteddy#Software
 
+# Voraussetzungen:
+
+- Multipolygon, aber nicht selbst-überschneidend.
+
 # Zu klären
 
 - Sich selbst überschneidende Polygonlinie (ok, oder muss es abgefangen werden)
-- bbox über Datumsgrenze
-- Grenzüberlappende Linien, Relationen (osmconvert: Flächen) abschneiden oder behalten?
+- bbox über Datumsgrenze -> vertagen
+- Grenzüberlappende Linien, Relationen (osmconvert: Flächen) abschneiden oder behalten? -> Behalten.
 - Werden folgende Daten benötigt?
-  - Autor
-  - Erstellungsdatum
-  - Versionsnummer
-- Dokumentationssprache?
+  - Autor -> Verwerfen
+  - Erstellungsdatum -> Verwerfen
+  - Versionsnummer -> Verwerfen
+  - ... -> Verwerfen
+- Dokumentationssprache? -> Englisch
