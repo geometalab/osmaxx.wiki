@@ -76,3 +76,4 @@ http://wiki.openstreetmap.org/wiki/User:Computerteddy#Software
   - Autor
   - Erstellungsdatum
   - Versionsnummer
+- Dokumentationssprache?
