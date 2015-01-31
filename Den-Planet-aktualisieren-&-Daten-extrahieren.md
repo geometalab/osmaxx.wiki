@@ -1,6 +1,6 @@
 # Updating the planet
 
-
+    osmupdate planet-latest.osm.pbf planet-latest-updated.osm.pbf [--day]
 
 # Extracting data
 
