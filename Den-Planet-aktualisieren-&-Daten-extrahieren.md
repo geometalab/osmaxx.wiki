@@ -31,10 +31,10 @@ http://wiki.openstreetmap.org/wiki/Osmosis/Tuning
     sudo apt-get install osmctools
 
 ##### bbox
-    osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile
+    osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile --hash-memory=2000 
 
 ##### poly
-    osmconvert $pbfinfile -B=$polyfile --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile
+    osmconvert $pbfinfile -B=$polyfile --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile --hash-memory=2000 
 
 ##### Tuning
     osmconvert --help
