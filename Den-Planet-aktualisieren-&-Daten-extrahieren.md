@@ -4,66 +4,68 @@
 
 ## osmosis
 
-### Installation (Ubuntu)
+##### Installation (Ubuntu)
 
     sudo apt-get install osmosis
 
-### bbox
+##### bbox
 
     export JAVACMD_OPTIONS=-server;
     export JAVACMD_OPTIONS=-Xmx2G;
     osmosis --read-pbf file=$pbfinfile --bounding-box top=$maxlat left=$minlon bottom=$minlat right=$maxlon --write-pbf file=$pbfoutfile
 
-### poly
+##### poly
 
     export JAVACMD_OPTIONS=-server;
     export JAVACMD_OPTIONS=-Xmx2G;
     osmosis --read-pbf file="$pbfinfile" --bounding-polygon file="$polyfile" --write-pbf file="$pbfoutfile"
 
+
+
 ## osmconvert
 
-### Installation (Ubuntu)
+##### Installation (Ubuntu)
 
     sudo apt-get install osmctools
 
-### bbox
+##### bbox
     osmconvert $pbfinfile -b=$minlon,$minlat,$maxlon,$maxlat --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile
 
-### poly
+##### poly
     osmconvert $pbfinfile -B=$polyfile --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile
 
 ## osmchange
 
 Keine Unterstützung für .pbf / .o5m Dateien.
 
-### Installation (Ubuntu)
+##### Installation (Ubuntu)
 
 ???
 
-### bbox
+##### bbox
 
     <$osminfile ./osmchange -b=$minlon,$minlat,$maxlon,$maxlat >$osmoutfile
 
-### poly
+#### poly
 
     <$osminfile ./osmchange -B=$polyfile >$osmoutfile
 
 
 ## Benchmarks
 
-### osmosis bbox
+##### osmosis bbox
     time osmosis --read-pbf file=switzerland-latest.osm.pbf --bounding-box top=47 left=7 bottom=46 right=8 --write-pbf file=osmosis-out.pbf
 0m25
 
-### osmosis poly
+##### osmosis poly
     time osmosis --read-pbf file="switzerland-latest.osm.pbf" --bounding-polygon file="polygon.poly" --write-pbf file="osmosis-out.pbf"
 1m05
 
-### osmconvert bbox
+##### osmconvert bbox
     time osmconvert switzerland-latest.osm.pbf -b=7,46,8,47 --out-pbf -o=osmconvert-out.pbf
 0m10
 
-### osmconvert poly
+##### osmconvert poly
     time osmconvert switzerland-latest.osm.pbf -B=polygon.poly --out-pbf -o=osmconvert-out.pbf
 0m18
 
