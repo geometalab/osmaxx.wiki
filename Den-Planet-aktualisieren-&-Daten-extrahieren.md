@@ -10,10 +10,14 @@
 
 ### bbox
 
+    export JAVACMD_OPTIONS=-server;
+    export JAVACMD_OPTIONS=-Xmx2G;
     osmosis --read-pbf file=$pbfinfile --bounding-box top=$maxlat left=$minlon bottom=$minlat right=$maxlon --write-pbf file=$pbfoutfile
 
 ### poly
 
+    export JAVACMD_OPTIONS=-server;
+    export JAVACMD_OPTIONS=-Xmx2G;
     osmosis --read-pbf file="$pbfinfile" --bounding-polygon file="$polyfile" --write-pbf file="$pbfoutfile"
 
 ## osmconvert
