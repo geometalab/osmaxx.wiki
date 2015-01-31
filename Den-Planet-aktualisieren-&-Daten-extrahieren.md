@@ -1,6 +1,8 @@
-# Planet aktualisieren
+# Updating the planet
 
-# Daten extrahieren
+
+
+# Extracting data
 
 ## osmosis
 
