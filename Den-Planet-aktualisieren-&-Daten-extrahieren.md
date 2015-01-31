@@ -1,10 +1,18 @@
 # Updating datasets
 
+## List of commands
+
 ##### Update the complete planet file
     osmupdate planet-latest.osm.pbf planet-latest-updated.osm.pbf [[--hour] --day]
 
 ##### Generate a .o5c change file between old and current planet
     osmupdate [--keep-tempfiles] --day planet-latest.osm.pbf planet-update.o5c
+
+## Workflow variants
+
+1. Always make new extracts from the updated planet file
+2. Update the planet and keep temp files (`osmupdate --keep-tempfiles`). Apply `osmupdate [-b | -B] --keep-tempfiles` on extract files. This reuses the downloaded diffs.
+3. Use `osmupdate planet.pbf diff.o5c` to generate a diff between old and current planet. Apply the .o5c file to the extracts (is this possible?) and to the planet to update these files. The .o5c file should also be usable to update databases with osmosis/osm2pgsql according to http://wiki.openstreetmap.org/wiki/Osmupdate#Assembling_an_OSM_Change_file .
 
 # Extracting data
 
