@@ -20,7 +20,9 @@
     export JAVACMD_OPTIONS=-Xmx2G;
     osmosis --read-pbf file="$pbfinfile" --bounding-polygon file="$polyfile" --write-pbf file="$pbfoutfile"
 
+##### Tuning
 
+http://wiki.openstreetmap.org/wiki/Osmosis/Tuning
 
 ## osmconvert
 
@@ -33,6 +35,9 @@
 
 ##### poly
     osmconvert $pbfinfile -B=$polyfile --out-pbf [--complete-ways | --complex-ways] -o=$pbfoutfile
+
+##### Tuning
+    osmconvert --help
 
 ## osmchange
 
