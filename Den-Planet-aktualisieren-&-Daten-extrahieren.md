@@ -1,6 +1,10 @@
-# Updating the planet
+# Updating datasets
 
+##### Update the complete planet file
     osmupdate planet-latest.osm.pbf planet-latest-updated.osm.pbf [[--hour] --day]
+
+##### Generate a .o5c change file
+    osmupdate [--keep-tempfiles] --day planet-latest.osm.pbf planet-update.o5c
 
 # Extracting data
 
