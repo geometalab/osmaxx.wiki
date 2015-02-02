@@ -4,9 +4,9 @@
 * Tools: http://spatialreference.org/ and http://epsg.io/
 * [Determining UTM zone (to convert) from longitude/latitude](http://stackoverflow.com/questions/9186496/determining-utm-zone-to-convert-from-longitude-latitude?rq=1) (StackOverflow)
 
-# Code List
+# EPSG Code List
 
-Widely used EPSG codes:
+## Widely used EPSG codes:
 
 Coord System                 	| EPSG Code
 --------------------------------|----------
@@ -15,6 +15,7 @@ Longitude / Latitude (WGS 84)	| 4326
 Longitude / Latitude (NAD 83)	| 4629
 Longitude / Latitude (OSGB 36)	| 4277
 
+## UTM
 UTM WGS 84 - 60 EPSG codes (Universal Transverse Mercator (WGS 84) - EPSG code Table):
 
           	| UTM Zone                    	| EPSG Code
