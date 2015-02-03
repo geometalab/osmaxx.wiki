@@ -24,7 +24,7 @@ In the bounding box definition mode, the page displays a one-line text input for
 A bounding box is indicated at all times while in this mode, by an opaque line at its border and by a transparent shading __outside__ the box. (So that the inside can be seen unobstructed.) The edges of the box can be moved independently by dragging with the mouse. (When starting to drag near a bounding box edge, this must not pan the map.)
 
 ## Excerpt selection mode
-In this mode, the page displayes a list (fixed or drop-down - __TBD__) of names of available previous or pre-difined selections, in the following order:
+In this mode, the page displays a list (fixed or drop-down - __TBD__) of names of available previous or predefined selections, in the following order:
 
 * all bounding boxes previously chosen by this user (__order TBD__, maybe reverse chronological?)
 * available administrative areas, in alphabetical order
@@ -38,4 +38,4 @@ Only one item can be selected in the list at once. Doing so will highlight that 
 When hovering the map, all available excerpts containing the geographic position of the mouse pointer will be highlighted (differently than the selected one, e.g. different color). When clicking into a single excerpt's area, this excerpt will be selected and highlighted and the selection on the list updated accordingly.
 
 # Finishing
-Once the user is satisfied with their selection they can just proceed with the [[other steps|User Interaction Suggestion]] and the selection will be used opon [[issuing the export request|User Interaction Suggestion: request submission]].
+Once the user is satisfied with their selection they can just proceed with the [[other steps|User Interaction Suggestion]] and the selection will be used upon [[issuing the export request|User Interaction Suggestion: request submission]].
