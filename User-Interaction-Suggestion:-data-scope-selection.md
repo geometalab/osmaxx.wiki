@@ -21,6 +21,8 @@ Further interaction possibilities depend on the mode.
 In the bounding box definition mode, the page displays a one-line text input for the **name** of the new excerpt (required), a checkbox to indicated whether the new excerpt shall be **public** (checked by default) and a map.
 
 ### Map in bounding box definition mode
+![mockup of map when choosing a bounding box](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/bbox-map-mockup.png)
+
 A bounding box is indicated at all times while in this mode, by an opaque line at its border and by a transparent shading __outside__ the box. (So that the inside can be seen unobstructed.) The edges of the box can be moved independently by dragging with the mouse. (When starting to drag near a bounding box edge, this must not pan the map.)
 
 ## Excerpt selection mode
