@@ -87,7 +87,10 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 0m10
 
     time osmconvert planet-150119.osm.pbf -b=7,46,8,47 --out-pbf -o=osmconvert-out.pbf --hash-memory=2000
-14m22
+14m22 (Stefans Laptop)
+9m29  (Fat Server, 20GB)
+9m37  (Fat Server, 2GB)
+
 
 ##### osmconvert poly
     time osmconvert switzerland-latest.osm.pbf -B=polygon.poly --out-pbf -o=osmconvert-out.pbf
