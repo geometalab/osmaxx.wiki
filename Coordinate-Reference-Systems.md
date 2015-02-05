@@ -10,6 +10,7 @@
 
 Coord System                 	| EPSG Code
 --------------------------------|----------
+Pseudo-Merkator                 | 3857
 Longitude / Latitude (WGS 72)	| 4322
 Longitude / Latitude (WGS 84)	| 4326
 Longitude / Latitude (NAD 83)	| 4629
