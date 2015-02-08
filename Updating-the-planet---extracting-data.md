@@ -98,7 +98,7 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 
 # Aufschneiden in 1° Kacheln
 
-- http://wiki.openstreetmap.org/wiki/User:Computerteddy#Software
+- http://wiki.openstreetmap.org/wiki/User:Computerteddy#Software (generates no output)
 - http://wiki.openstreetmap.org/wiki/Osm_tile
 - http://wiki.openstreetmap.org/wiki/Osmcut
 
