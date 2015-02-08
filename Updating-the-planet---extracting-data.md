@@ -103,6 +103,7 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 - http://wiki.openstreetmap.org/wiki/Osmcut
 - http://wiki.openstreetmap.org/wiki/Mapsplit (size of tiles hardcoded to zoomlevel 13 according to https://github.com/PedaB/mapsplit/issues/4 )
 - http://wiki.openstreetmap.org/wiki/OSMT (supports only .osm format)
+- http://wiki.openstreetmap.org/wiki/Splitter (produces variable-size tiles only)
 
 # Voraussetzungen:
 
