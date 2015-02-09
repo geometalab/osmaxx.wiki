@@ -15,15 +15,24 @@ The following export formats will be available
 If any of the [GIS file formats](#gis) are selected, additional options will become available that affect export to these formats:
 
 ### Coordinate reference system
-The user can choose the target coordinate reference system (CRS) for the exported GIS files. Available CRSs will be those listed on [[Coordinate Reference Systems]]. A sensible default (**TBD**, probably Pseudo-Merkator (EPSG 3857) or WGS 84 (EPGS 4326)) will be pre-selected initially. Available CRSs will be listed in groups, in the following order:
+The user can choose the target coordinate reference system (CRS) for the exported GIS files. Available CRSs will be those listed on [[Coordinate Reference Systems]]. Available CRSs will be listed in groups, in the following order:
 * The 4 "Widely used EPSG codes", ordered by EPGS code
 * UTM codes of all UTM zones containing all or parts of the currently chosen excerpt, ordered by area of the respective overlap between zone and excerpt
 * all other UTM codes, ordered by EPGS code
+
+A sensible default (**TBD**, probably Pseudo-Merkator (EPSG 3857) or WGS 84 (EPGS 4326)) will be pre-selected initially.
 
 The **same** CRS will be used for **all** chosen GIS formats. This option will **not affect the export of navigation / routing** data.
 
 ### Detail level
 The user can choose a target level of detail (LoD).
+
+Available levels will be
+* verbatim
+* simplified
+* combinded
+
+The default 'verbatim' will be be pre-selected initially.
 
 The **same** LoD will be used for **all** chosen GIS formats. This option will **not affect the export of navigation / routing** data.
 
