@@ -40,3 +40,8 @@ The selected LoD will be used for **all** chosen GIS formats. This option will *
 The user may [[change the excerpt|User Interaction Suggestion: data scope selection]] any time, independent of already chosen export options. This means that **already selected options might become unavailable**. Selected options that do become unavailable will **not** be automatically deselected. Rather, their incompatibility with the newly chosen excerpt will be visually highlighted and the user will be unable to [[proceed|User Interaction Suggestion: request submission]] until he either explicitly deselects these options or changes the excerpt again to one that supports the selected options.
 
 Non-selected unavailable options will be inactive (i.e. grayed out and not selectable).
+
+# Finishing
+Once the user is satisfied with their selection they can just proceed with the [[final step|User Interaction Suggestion: request submission]] (issue the export request).
+
+Alternatively, the user can go back to the [[previous step|User Interaction Suggestion: data scope selection]] and choose a different excerpt. This [might force](#conflict-handling) the user to adapt their choice of options before issuing the export request.
