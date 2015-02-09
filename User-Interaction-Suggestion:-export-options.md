@@ -22,7 +22,7 @@ The user can choose the target coordinate reference system (CRS) for the exporte
 
 A sensible default (**TBD**, probably Pseudo-Merkator (EPSG 3857) or WGS 84 (EPGS 4326)) will be pre-selected initially.
 
-The **same** CRS will be used for **all** chosen GIS formats. This option will **not affect the export of navigation / routing** data.
+The selected CRS will be used for **all** chosen GIS formats. This option will **not affect the export of navigation / routing** data.
 
 ### Detail level
 The user can choose a target level of detail (LoD).
@@ -34,7 +34,7 @@ Available levels will be
 
 The default 'verbatim' will be be pre-selected initially.
 
-The **same** LoD will be used for **all** chosen GIS formats. This option will **not affect the export of navigation / routing** data.
+The selected LoD will be used for **all** chosen GIS formats. This option will **not affect the export of navigation / routing** data.
 
 # Conflict handling
 The user may [[change the excerpt|User Interaction Suggestion: data scope selection]] any time, independent of already chosen export options. This means that **already selected options might become unavailable**. Selected options that do become unavailable will **not** be automatically deselected. Rather, their incompatibility with the newly chosen excerpt will be visually highlighted and the user will be unable to [[proceed|User Interaction Suggestion: request submission]] until he either explicitly deselects these options or changes the excerpt again to one that supports the selected options.
