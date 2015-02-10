@@ -108,7 +108,7 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 ## Runtime `lsplitter.sh`
 
 1st pass: 2.5h  
-2nd pass: tbd
+2nd pass: 223m24s
 
 # Voraussetzungen:
 
