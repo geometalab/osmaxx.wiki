@@ -105,6 +105,11 @@ Keine Unterstützung für .pbf / .o5m Dateien.
 - http://wiki.openstreetmap.org/wiki/OSMT (supports only .osm format)
 - http://wiki.openstreetmap.org/wiki/Splitter (produces variable-size tiles only)
 
+## Runtime `lsplitter.sh`
+
+1st pass: 2.5h
+2nd pass: tbd
+
 # Voraussetzungen:
 
 - Multipolygon, aber nicht selbst-überschneidend.
