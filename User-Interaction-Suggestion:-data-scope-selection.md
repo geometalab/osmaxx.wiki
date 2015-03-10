@@ -6,7 +6,7 @@ On the osmaxx website, the user can choose what excerpt to export:
 * fixed list of administrative areas (mostly countries)
 
 # Excerpt choice modi
-The page has two modi, one for defining a new bounding box and another for selecting previous and pre-defined excerpts. One can switch the modus. Switching __might__ or might not discard the current mode's scope selection, including options directly related to it. Switching __must__ however retain all [[export format choices and export options choices|User Interaction Suggestion: export options]] made so far.
+The page has two modi, one for defining a new bounding box and another for selecting previous and pre-defined excerpts. [One can switch the modus.](../issues/11) Switching __might__ or might not discard the current mode's scope selection, including options directly related to it. Switching __must__ however retain all [[export format choices and export options choices|User Interaction Suggestion: export options]] made so far.
 
 ## Map
 In both modes, a map is displayed. The map can be navigated freely as follows:
