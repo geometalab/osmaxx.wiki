@@ -5,3 +5,9 @@ Once the user is satisfied with their [[choice of excerpt|User Interaction Sugge
 # Request acknowledgement
 
 Upon clicking the button, the user is told to wait and to expect [[an email|User Interaction Suggestion: job done email]] to the address associated with the user account's openID. That email address is displayed, for the user to know what inbox to check.
+
+# Download
+
+A user should be able see a list of available downloads (of its export requests).
+Downloads should be single files and not packaged together in a container like zip.
+Downloads will be linked by a random generated hash. Authentication is not necessary, so people can send the download link to another person.
