@@ -287,8 +287,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1179</x>
       <y>378</y>
-      <w>45</w>
-      <h>63</h>
+      <w>44</w>
+      <h>62</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
     <additional_attributes>27;45;27;27</additional_attributes>
@@ -298,8 +298,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1197</x>
       <y>486</y>
-      <w>45</w>
-      <h>63</h>
+      <w>44</w>
+      <h>62</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
     <additional_attributes>27;45;27;27</additional_attributes>
@@ -309,8 +309,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1233</x>
       <y>351</y>
-      <w>108</w>
-      <h>234</h>
+      <w>107</w>
+      <h>233</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>90;216;90;36;27;27</additional_attributes>
@@ -320,8 +320,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1233</x>
       <y>513</y>
-      <w>90</w>
-      <h>72</h>
+      <w>89</w>
+      <h>71</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>72;54;72;27;27;27</additional_attributes>
@@ -331,8 +331,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1287</x>
       <y>540</y>
-      <w>45</w>
-      <h>81</h>
+      <w>44</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>27;63;27;27</additional_attributes>
@@ -342,8 +342,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1242</x>
       <y>576</y>
-      <w>90</w>
-      <h>99</h>
+      <w>89</w>
+      <h>98</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
     <additional_attributes>27;81;72;81;72;27</additional_attributes>
@@ -493,36 +493,13 @@ bg=cyan</panel_attributes>
   <element>
     <type>com.umlet.element.Relation</type>
     <coordinates>
-      <x>765</x>
-      <y>594</y>
-      <w>89</w>
-      <h>71</h>
+      <x>180</x>
+      <y>576</y>
+      <w>674</w>
+      <h>152</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;54;72;27</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.custom.Component</type>
-    <coordinates>
-      <x>675</x>
-      <y>639</y>
-      <w>117</w>
-      <h>72</h>
-    </coordinates>
-    <panel_attributes> 
-Zip</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <type>com.umlet.element.Relation</type>
-    <coordinates>
-      <x>171</x>
-      <y>585</y>
-      <w>377</w>
-      <h>143</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;</panel_attributes>
-    <additional_attributes>27;27;126;126;360;126</additional_attributes>
+    <additional_attributes>27;27;117;135;504;135;657;45</additional_attributes>
   </element>
   <element>
     <type>com.umlet.element.Relation</type>
@@ -556,30 +533,6 @@ Zip</panel_attributes>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>27;45;54;27;99;27;135;54</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.custom.Artefact</type>
-    <coordinates>
-      <x>531</x>
-      <y>684</y>
-      <w>99</w>
-      <h>72</h>
-    </coordinates>
-    <panel_attributes>Artefact
-fg=black
-</panel_attributes>
-    <additional_attributes/>
-  </element>
-  <element>
-    <type>com.umlet.element.Relation</type>
-    <coordinates>
-      <x>603</x>
-      <y>648</y>
-      <w>89</w>
-      <h>89</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;72;72;27</additional_attributes>
   </element>
   <element>
     <type>com.umlet.element.Class</type>
