@@ -287,8 +287,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1179</x>
       <y>378</y>
-      <w>44</w>
-      <h>62</h>
+      <w>45</w>
+      <h>63</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
     <additional_attributes>27;45;27;27</additional_attributes>
@@ -298,8 +298,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1197</x>
       <y>486</y>
-      <w>44</w>
-      <h>62</h>
+      <w>45</w>
+      <h>63</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
     <additional_attributes>27;45;27;27</additional_attributes>
@@ -309,8 +309,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1233</x>
       <y>351</y>
-      <w>107</w>
-      <h>233</h>
+      <w>108</w>
+      <h>234</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>90;216;90;36;27;27</additional_attributes>
@@ -320,8 +320,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1233</x>
       <y>513</y>
-      <w>89</w>
-      <h>71</h>
+      <w>90</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>72;54;72;27;27;27</additional_attributes>
@@ -331,8 +331,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1287</x>
       <y>540</y>
-      <w>44</w>
-      <h>80</h>
+      <w>45</w>
+      <h>81</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
     <additional_attributes>27;63;27;27</additional_attributes>
@@ -342,8 +342,8 @@ excerpt.pbf</panel_attributes>
     <coordinates>
       <x>1242</x>
       <y>576</y>
-      <w>89</w>
-      <h>98</h>
+      <w>90</w>
+      <h>99</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
     <additional_attributes>27;81;72;81;72;27</additional_attributes>
@@ -709,8 +709,8 @@ minute diffs
       <h>513</h>
     </coordinates>
     <panel_attributes>topcenter:osmaxx
-bg=light_gray
-fg=gray</panel_attributes>
+fg=gray
+</panel_attributes>
     <additional_attributes/>
   </element>
 </diagram>
