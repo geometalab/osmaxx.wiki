@@ -4,3 +4,14 @@
 
 ## Domain model (Django)
 ![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/Domain.png)
+
+### Excerpt types
+Excerpts come in several variants/types:
+* Visibility
+  * Public
+  * Private (only visible to user that created them)
+* Bounding geometry
+  * from DB (for user-defined bounding boxes)
+  * from `.poly` file (always public; semi-automatically generated from OSM data; for system-defined administrative areas like countries, counties, provinces)
+
+We decided not to subclass the `Excerpt` model for that. Instead the type is determined from the attributes.
