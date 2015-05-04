@@ -8,7 +8,7 @@
 
 ## Resources
 
-| Resource of osmaxx.tld | Application part / View | access |
+| Resource of osmaxx.tld | Application part / View | Access |
 |--- |--- |--- |
 | `/` | &bull; Login mask<br />&bull; Osmaxx welcome page/Overview (links to downloads, new extraction order, ...), <br />&rarr; current `/excerptexport` | public |
 | `/downloads` | &bull; Download overview (list of available downloads ordered by extraction order), <br />&rarr; current `/excerptexport/downloads` | login |
