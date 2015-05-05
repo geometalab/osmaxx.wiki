@@ -1,8 +1,12 @@
 # Architecture
+
+## Deployment
+![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/Deployment.png)
+
 ## Used tools and the data flows between them
 ![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/data%20flows%20and%20tools.png)
 
-## Domain model (Django)
+## Domain model (Django web application)
 ![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/Domain.png)
 
 ### Excerpt types
