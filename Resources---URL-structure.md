@@ -14,6 +14,7 @@
 | `/downloads` | &bull; Download overview (list of available downloads ordered by extraction order), <br />&rarr; current `/excerptexport/downloads` | login |
 | &nbsp;&nbsp;&nbsp;&nbsp;`/{downloadUUID}` | &bull; Ships single file for download | public |
 | `/orders` | &bull; orders overview (list of all orders: processing, finished, deleted, ...) | login |
-| &nbsp;&nbsp;&nbsp;&nbsp;`/new`<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`#existing-excerpt`<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`#new-excerpt` | &bull; Excerpt creation view, default shown view part: `existing excerpt`<br />&nbsp;&nbsp;&sdot; Use existing excerpts view part<br />&nbsp;&nbsp;&sdot; Create new excerpt view part | login |
+| &nbsp;&nbsp;&nbsp;&nbsp;`/new`<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`#existing-excerpt`<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`#new-excerpt` | &bull; Extraction order creation view, default shown view part: `existing excerpt`<br />&nbsp;&nbsp;&sdot; Use existing excerpts view part<br />&nbsp;&nbsp;&sdot; Create new excerpt view part | login |
+| &nbsp;&nbsp;&nbsp;&nbsp;`/new` [post] | &bull; Create new extraction order | login |
 | &nbsp;&nbsp;&nbsp;&nbsp;`/{extractionOrderId}` | &bull; Status of an extraction order<br />&rarr; page to load after successful creation of extraction order | login |
 | &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`/notify` | Notification api? | apikey
