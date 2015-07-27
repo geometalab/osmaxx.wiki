@@ -9,6 +9,9 @@
 ## Domain model (Django web application)
 ![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/Domain.png)
 
+## Excerpt converter
+![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/ExcerptConverterArchitecture.png)
+
 ### Excerpt types
 Excerpts come in several variants/types:
 * Visibility
