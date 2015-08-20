@@ -4,7 +4,7 @@
 [![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/Deployment.png)](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/Deployment.png)
 
 ## Data conversion service deployment
-[![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/DataConversionServiceDeployment.png)](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/DataConversionServiceDeployment.png)
+See https://github.com/geometalab/osmaxx-postgis-conversion/wiki/Architecture
 
 ## Used tools and the data flows between them
 [![](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/data%20flows%20and%20tools.png)](https://raw.githubusercontent.com/geometalab/osmaxx-wiki-vault/master/data%20flows%20and%20tools.png)
