@@ -14,36 +14,39 @@
   </thead>
   <tbody>
     <tr>
-      <td>`/login`</td><td>&bull; Login mask</td><td>public</td>
+      <td><code>/login</code></td><td>&bull; Login mask</td><td>public</td>
     </tr>
     <tr>
-      <td>`/`</td>
+      <td><code>/</code></td>
       <td>&bull; Osmaxx welcome page/Overview</td>
       <td>public</td>
     </tr><tr>
-      <td>`/downloads`</td>
+      <td><code>/downloads</code></td>
       <td>&bull; Download overview (list of available downloads ordered by extraction order)</td>
       <td>login</td>
     </tr><tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;`/{downloadUUID}`</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;<code>/{downloadUUID}</code></td>
       <td>&bull; Ships single file for download</td>
       <td>public</td>
     </tr><tr>
-      <td>`/orders`</td>
+      <td><code>/orders</code></td>
       <td>&bull; orders overview (list of all orders: processing, finished, deleted, ...)</td>
       <td>login</td>
     </tr><tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;`/new`
-        <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`/existing_excerpt`
-        <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`/new_excerpt`</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;<code>/new</code>
+        <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>/existing_excerpt</code>
+        <br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<code>/new_excerpt</code>
+      </td>
       <td>&bull; Extraction order creation view
         <br />&nbsp;&nbsp;&sdot; Create order from existing excerpt
-        <br />&nbsp;&nbsp;&sdot; Create order from new excerpt</td>
+        <br />&nbsp;&nbsp;&sdot; Create order from new excerpt
+      </td>
       <td>login</td>
     </tr><tr>
-      <td>&nbsp;&nbsp;&nbsp;&nbsp;`/{extractionOrderId}`</td>
+      <td>&nbsp;&nbsp;&nbsp;&nbsp;<code>/{extractionOrderId}`</td>
       <td>&bull; Status of an extraction order
-        <br />&rarr; page to load after successful creation of extraction order</td>
+        <br />&rarr; page to load after successful creation of extraction order
+      </td>
       <td>login</td>
     </tr>
   </tbody>
