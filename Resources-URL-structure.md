@@ -51,3 +51,18 @@
     </tr>
   </tbody>
 </table>
+
+## API
+<table>
+  <thead>
+    <tr><th>Resource of osmaxx.tld</th><th>Application part / View</th><th>Access</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><code>/api/bounding_geometry_from_excerpt/{ID}</code></td>
+      <td>[GeoJSON] Bounding geometry details used for visualization on map</td>
+      <td>login</td>
+    </tr>
+  </body>
+</table>
+
