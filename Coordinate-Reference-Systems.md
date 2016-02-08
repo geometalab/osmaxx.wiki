@@ -25,7 +25,7 @@ UTM Zone 1	| Northern Hemisphere (WGS 84)	| 32601
 UTM Zone 1	| Southern Hemisphere (WGS 84)	| 32701
 UTM Zone 2	| Northern Hemisphere (WGS 84)	| 32602
 UTM Zone 2	| Southern Hemisphere (WGS 84)	| 32702
-...			|								|
+⋮          	| ⋮                           	| ⋮
 UTM Zone 60	| Northern Hemisphere (WGS 84)	| 32660
 UTM Zone 60	| Southern Hemisphere (WGS 84)	| 32760
 
