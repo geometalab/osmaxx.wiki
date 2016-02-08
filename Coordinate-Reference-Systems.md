@@ -29,6 +29,6 @@ UTM Zone 2	| Southern Hemisphere (WGS 84)	| 32702
 UTM Zone 60	| Northern Hemisphere (WGS 84)	| 32660
 UTM Zone 60	| Southern Hemisphere (WGS 84)	| 32760
 
-Explanation: Format `32nsZZ` where `ns` (`6`=Northern, `7`=Southern) und `ZZ` = Zone, e.g. `01`
+Explanation: Format `32nsZZ` where `ns` (`6`=Northern, `7`=Southern) and `ZZ` = Zone, e.g. `01`
 
 [Source](http://reference.mapinfo.com/common/docs/mapxtend-dev-web-none-eng/miaware/doc/guide/xmlapi/coordsys/systems.htm)
