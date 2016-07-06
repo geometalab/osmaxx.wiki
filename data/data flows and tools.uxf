@@ -1,12 +1,13 @@
-<?xml version="1.0" encoding="UTF-8"?><diagram program="umlet" version="11.3">
-  <zoom_level>9</zoom_level>
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<diagram program="umlet" version="14.2">
+  <zoom_level>8</zoom_level>
   <element>
-    <type>com.umlet.element.custom.Component</type>
+    <type>com.baselet.element.old.element.Component</type>
     <coordinates>
-      <x>621</x>
-      <y>441</y>
-      <w>117</w>
-      <h>72</h>
+      <x>792</x>
+      <y>584</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> 
 osmupdate
@@ -15,12 +16,12 @@ fg=white</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Artefact</type>
+    <type>com.baselet.element.old.element.Artefact</type>
     <coordinates>
-      <x>765</x>
-      <y>297</y>
-      <w>108</w>
-      <h>72</h>
+      <x>920</x>
+      <y>608</y>
+      <w>96</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> (up to date)
  
@@ -28,12 +29,12 @@ excerpt.pbf</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Component</type>
+    <type>com.baselet.element.old.element.Component</type>
     <coordinates>
-      <x>900</x>
-      <y>324</y>
-      <w>117</w>
-      <h>72</h>
+      <x>1040</x>
+      <y>480</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> 
 OSM2pgsql
@@ -42,12 +43,12 @@ bg=black</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Component</type>
+    <type>com.baselet.element.old.element.Component</type>
     <coordinates>
-      <x>900</x>
-      <y>414</y>
-      <w>117</w>
-      <h>72</h>
+      <x>1040</x>
+      <y>560</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> 
 mkgmap
@@ -56,89 +57,56 @@ fg=white</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.SynchBarVertical</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>846</x>
-      <y>378</y>
-      <w>18</w>
-      <h>63</h>
+      <x>928</x>
+      <y>560</y>
+      <w>128</w>
+      <h>64</h>
     </coordinates>
-    <panel_attributes/>
-    <additional_attributes/>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>112;24;24;24;24;48</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>774</x>
-      <y>342</y>
-      <w>98</w>
+      <x>616</x>
+      <y>232</y>
+      <w>104</w>
       <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>81;63;27;63;27;27</additional_attributes>
+    <additional_attributes>88;64;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>828</x>
-      <y>333</y>
-      <w>89</w>
-      <h>80</h>
+      <x>1120</x>
+      <y>488</y>
+      <w>80</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>72;27;27;63</additional_attributes>
+    <additional_attributes>64;24;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>828</x>
-      <y>387</y>
-      <w>89</w>
-      <h>80</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>72;63;27;27</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.Relation</type>
-    <coordinates>
-      <x>423</x>
-      <y>45</y>
-      <w>116</w>
-      <h>89</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>99;72;27;27</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.Relation</type>
-    <coordinates>
-      <x>990</x>
-      <y>333</y>
-      <w>89</w>
-      <h>44</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>72;27;27;27</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.Relation</type>
-    <coordinates>
-      <x>936</x>
-      <y>459</y>
-      <w>44</w>
-      <h>80</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;63;27;27</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.custom.Artefact</type>
-    <coordinates>
-      <x>909</x>
-      <y>522</y>
-      <w>99</w>
+      <x>1072</x>
+      <y>600</y>
+      <w>40</w>
       <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>24;56;24;24</additional_attributes>
+  </element>
+  <element>
+    <type>com.baselet.element.old.element.Artefact</type>
+    <coordinates>
+      <x>1048</x>
+      <y>656</y>
+      <w>88</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> 
  
@@ -146,12 +114,12 @@ excerpt.img</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Component</type>
+    <type>com.baselet.element.old.element.Component</type>
     <coordinates>
-      <x>360</x>
-      <y>297</y>
-      <w>117</w>
-      <h>72</h>
+      <x>560</x>
+      <y>456</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> 
 osmconvert
@@ -160,45 +128,45 @@ fg=white</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>405</x>
-      <y>216</y>
-      <w>44</w>
-      <h>98</h>
+      <x>600</x>
+      <y>384</y>
+      <w>40</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;81;27;27</additional_attributes>
+    <additional_attributes>24;72;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>459</x>
-      <y>126</y>
-      <w>80</w>
-      <h>89</h>
+      <x>648</x>
+      <y>304</y>
+      <w>72</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;72;63;27</additional_attributes>
+    <additional_attributes>24;64;56;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>495</x>
-      <y>126</y>
-      <w>80</w>
-      <h>89</h>
+      <x>680</x>
+      <y>304</y>
+      <w>72</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>63;72;27;27</additional_attributes>
+    <additional_attributes>56;64;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.custom.Artefact</type>
+    <type>com.baselet.element.old.element.Artefact</type>
     <coordinates>
-      <x>540</x>
-      <y>297</y>
-      <w>117</w>
-      <h>72</h>
+      <x>720</x>
+      <y>456</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> (out of date)
  
@@ -206,155 +174,155 @@ excerpt.pbf</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>450</x>
-      <y>306</y>
-      <w>107</w>
-      <h>44</h>
+      <x>640</x>
+      <y>464</y>
+      <w>96</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>90;27;27;27</additional_attributes>
+    <additional_attributes>80;24;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>711</x>
-      <y>306</y>
-      <w>71</w>
-      <h>188</h>
+      <x>872</x>
+      <y>592</y>
+      <w>64</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>54;27;36;27;36;171;27;171</additional_attributes>
+    <additional_attributes>48;48;32;48;32;24;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>648</x>
-      <y>189</y>
-      <w>62</w>
-      <h>233</h>
+      <x>816</x>
+      <y>360</y>
+      <w>56</w>
+      <h>208</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>45;216;45;27;27;27</additional_attributes>
+    <additional_attributes>40;192;40;24;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>630</x>
-      <y>324</y>
-      <w>53</w>
-      <h>98</h>
+      <x>800</x>
+      <y>480</y>
+      <w>48</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>36;81;36;27;27;27</additional_attributes>
+    <additional_attributes>32;72;32;24;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>648</x>
-      <y>378</y>
-      <w>44</w>
-      <h>80</h>
+      <x>816</x>
+      <y>528</y>
+      <w>40</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;63;27;27</additional_attributes>
+    <additional_attributes>24;56;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.custom.SynchBarHorizontal</type>
+    <type>com.baselet.element.old.element.SynchBarHorizontal</type>
     <coordinates>
-      <x>639</x>
-      <y>396</y>
-      <w>72</w>
-      <h>18</h>
+      <x>808</x>
+      <y>544</y>
+      <w>64</w>
+      <h>16</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>1035</x>
-      <y>333</y>
-      <w>143</w>
-      <h>62</h>
+      <x>1160</x>
+      <y>488</y>
+      <w>128</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
-    <additional_attributes>126;45;27;27</additional_attributes>
+    <additional_attributes>112;40;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>1179</x>
-      <y>378</y>
-      <w>44</w>
-      <h>62</h>
+      <x>1288</x>
+      <y>528</y>
+      <w>40</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;45;27;27</additional_attributes>
+    <additional_attributes>24;40;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>1197</x>
-      <y>486</y>
-      <w>44</w>
-      <h>62</h>
+      <x>1304</x>
+      <y>624</y>
+      <w>40</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;45;27;27</additional_attributes>
+    <additional_attributes>24;40;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>1233</x>
-      <y>351</y>
-      <w>107</w>
-      <h>233</h>
+      <x>1336</x>
+      <y>504</y>
+      <w>96</w>
+      <h>208</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
-    <additional_attributes>90;216;90;36;27;27</additional_attributes>
+    <additional_attributes>80;192;80;32;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>1233</x>
-      <y>513</y>
-      <w>89</w>
-      <h>71</h>
+      <x>1336</x>
+      <y>648</y>
+      <w>80</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
-    <additional_attributes>72;54;72;27;27;27</additional_attributes>
+    <additional_attributes>64;48;64;24;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>1287</x>
-      <y>540</y>
-      <w>44</w>
-      <h>80</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;.</panel_attributes>
-    <additional_attributes>27;63;27;27</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.Relation</type>
-    <coordinates>
-      <x>1242</x>
-      <y>576</y>
-      <w>89</w>
-      <h>98</h>
-    </coordinates>
-    <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;81;72;81;72;27</additional_attributes>
-  </element>
-  <element>
-    <type>com.umlet.element.custom.Artefact</type>
-    <coordinates>
-      <x>909</x>
-      <y>621</y>
-      <w>117</w>
+      <x>1384</x>
+      <y>672</y>
+      <w>40</w>
       <h>72</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;.</panel_attributes>
+    <additional_attributes>24;56;24;24</additional_attributes>
+  </element>
+  <element>
+    <type>com.baselet.element.old.element.Relation</type>
+    <coordinates>
+      <x>1344</x>
+      <y>704</y>
+      <w>80</w>
+      <h>88</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>24;72;64;72;64;24</additional_attributes>
+  </element>
+  <element>
+    <type>com.baselet.element.old.element.Artefact</type>
+    <coordinates>
+      <x>1048</x>
+      <y>744</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>GIS files:
 - excerpt.shp
@@ -363,23 +331,23 @@ excerpt.pbf</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Actor</type>
+    <type>com.baselet.element.old.element.Actor</type>
     <coordinates>
-      <x>162</x>
-      <y>513</y>
-      <w>90</w>
-      <h>108</h>
+      <x>384</x>
+      <y>648</y>
+      <w>80</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>osmaxx user</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Component</type>
+    <type>com.baselet.element.old.element.Component</type>
     <coordinates>
-      <x>1152</x>
-      <y>621</y>
-      <w>117</w>
-      <h>72</h>
+      <x>1264</x>
+      <y>744</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> 
 ogr2ogr
@@ -388,67 +356,67 @@ fg=white</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>999</x>
-      <y>639</y>
-      <w>170</w>
-      <h>44</h>
+      <x>1128</x>
+      <y>760</y>
+      <w>152</w>
+      <h>40</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;27;153;27</additional_attributes>
+    <additional_attributes>24;24;136;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.custom.SynchBarVertical</type>
+    <type>com.baselet.element.old.element.SynchBarVertical</type>
     <coordinates>
-      <x>828</x>
-      <y>576</y>
-      <w>18</w>
-      <h>63</h>
+      <x>976</x>
+      <y>704</y>
+      <w>16</w>
+      <h>56</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>810</x>
-      <y>540</y>
-      <w>116</w>
-      <h>80</h>
+      <x>960</x>
+      <y>672</y>
+      <w>104</w>
+      <h>72</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;63;99;27</additional_attributes>
+    <additional_attributes>24;56;88;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>810</x>
-      <y>585</y>
-      <w>116</w>
-      <h>71</h>
+      <x>960</x>
+      <y>712</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;27;99;54</additional_attributes>
+    <additional_attributes>24;24;88;48</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>369</x>
-      <y>432</y>
-      <w>485</w>
-      <h>188</h>
+      <x>568</x>
+      <y>576</y>
+      <w>432</w>
+      <h>168</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;27;27;171;468;171</additional_attributes>
+    <additional_attributes>24;24;24;152;416;152</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.custom.SendSignal</type>
+    <type>com.baselet.element.old.element.SendSignal</type>
     <coordinates>
-      <x>360</x>
-      <y>423</y>
-      <w>90</w>
-      <h>36</h>
+      <x>560</x>
+      <y>568</y>
+      <w>80</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>send
 Email
@@ -456,12 +424,12 @@ bg=cyan</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.ReceiveSignal</type>
+    <type>com.baselet.element.old.element.ReceiveSignal</type>
     <coordinates>
-      <x>234</x>
-      <y>540</y>
-      <w>90</w>
-      <h>36</h>
+      <x>448</x>
+      <y>672</y>
+      <w>80</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>receive
 Email
@@ -469,78 +437,78 @@ bg=cyan</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>252</x>
-      <y>549</y>
-      <w>143</w>
-      <h>107</h>
+      <x>464</x>
+      <y>680</y>
+      <w>128</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>126;90;27;90;27;27</additional_attributes>
+    <additional_attributes>112;80;24;80;24;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.custom.State</type>
+    <type>com.baselet.element.old.element.State</type>
     <coordinates>
-      <x>378</x>
-      <y>621</y>
-      <w>135</w>
-      <h>36</h>
+      <x>576</x>
+      <y>744</y>
+      <w>120</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>visit download page</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>180</x>
-      <y>576</y>
-      <w>674</w>
-      <h>152</h>
+      <x>400</x>
+      <y>704</y>
+      <w>600</w>
+      <h>136</h>
     </coordinates>
     <panel_attributes>lt=&lt;-</panel_attributes>
-    <additional_attributes>27;27;117;135;504;135;657;45</additional_attributes>
+    <additional_attributes>24;24;104;120;448;120;584;40</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>414</x>
-      <y>630</y>
-      <w>44</w>
-      <h>98</h>
+      <x>608</x>
+      <y>752</y>
+      <w>40</w>
+      <h>88</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
-    <additional_attributes>27;27;27;81</additional_attributes>
+    <additional_attributes>24;24;24;72</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>198</x>
-      <y>243</y>
-      <w>251</w>
-      <h>260</h>
+      <x>416</x>
+      <y>408</y>
+      <w>224</w>
+      <h>232</h>
     </coordinates>
     <panel_attributes>lt=.</panel_attributes>
-    <additional_attributes>27;243;90;27;234;27</additional_attributes>
+    <additional_attributes>24;216;80;24;208;24</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Relation</type>
+    <type>com.baselet.element.old.element.Relation</type>
     <coordinates>
-      <x>630</x>
-      <y>261</y>
-      <w>152</w>
-      <h>71</h>
+      <x>800</x>
+      <y>424</y>
+      <w>136</w>
+      <h>200</h>
     </coordinates>
     <panel_attributes>lt=&lt;.</panel_attributes>
-    <additional_attributes>27;45;54;27;99;27;135;54</additional_attributes>
+    <additional_attributes>24;40;48;24;120;24;120;184</additional_attributes>
   </element>
   <element>
-    <type>com.umlet.element.Class</type>
+    <type>com.baselet.element.old.element.Class</type>
     <coordinates>
-      <x>1161</x>
-      <y>369</y>
-      <w>99</w>
-      <h>36</h>
+      <x>1272</x>
+      <y>520</y>
+      <w>88</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>OSM2pgsql
 default tables
@@ -548,23 +516,23 @@ default tables
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.SimpleComponent</type>
+    <type>com.baselet.element.old.element.SimpleComponent</type>
     <coordinates>
-      <x>1125</x>
-      <y>423</y>
-      <w>171</w>
-      <h>90</h>
+      <x>1240</x>
+      <y>568</y>
+      <w>152</w>
+      <h>80</h>
     </coordinates>
     <panel_attributes>SQL</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Class</type>
+    <type>com.baselet.element.old.element.Class</type>
     <coordinates>
-      <x>1161</x>
-      <y>531</y>
-      <w>99</w>
-      <h>36</h>
+      <x>1272</x>
+      <y>664</y>
+      <w>88</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>custom
 oxmaxx tables
@@ -572,67 +540,67 @@ oxmaxx tables
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.SynchBarHorizontal</type>
+    <type>com.baselet.element.old.element.SynchBarHorizontal</type>
     <coordinates>
-      <x>1278</x>
-      <y>558</y>
-      <w>72</w>
-      <h>18</h>
+      <x>1376</x>
+      <y>688</y>
+      <w>64</w>
+      <h>16</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Database</type>
+    <type>com.baselet.element.old.element.Database</type>
     <coordinates>
-      <x>1062</x>
-      <y>324</y>
-      <w>297</w>
-      <h>279</h>
+      <x>1184</x>
+      <y>480</y>
+      <w>264</w>
+      <h>248</h>
     </coordinates>
     <panel_attributes>PostGIS</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Actor</type>
+    <type>com.baselet.element.old.element.Actor</type>
     <coordinates>
-      <x>351</x>
-      <y>18</y>
-      <w>72</w>
-      <h>108</h>
+      <x>552</x>
+      <y>208</y>
+      <w>64</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes/>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.Actor</type>
+    <type>com.baselet.element.old.element.Actor</type>
     <coordinates>
-      <x>369</x>
-      <y>27</y>
-      <w>108</w>
-      <h>108</h>
+      <x>568</x>
+      <y>216</y>
+      <w>96</w>
+      <h>96</h>
     </coordinates>
     <panel_attributes>OSM contributors</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Database</type>
+    <type>com.baselet.element.old.element.Database</type>
     <coordinates>
-      <x>468</x>
-      <y>117</y>
-      <w>99</w>
-      <h>36</h>
+      <x>656</x>
+      <y>296</y>
+      <w>88</w>
+      <h>32</h>
     </coordinates>
     <panel_attributes>OSM</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Artefact</type>
+    <type>com.baselet.element.old.element.Artefact</type>
     <coordinates>
-      <x>378</x>
-      <y>171</y>
-      <w>108</w>
-      <h>72</h>
+      <x>576</x>
+      <y>344</y>
+      <w>96</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes> 
  
@@ -640,12 +608,12 @@ planet-latest.pbf</panel_attributes>
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Artefact</type>
+    <type>com.baselet.element.old.element.Artefact</type>
     <coordinates>
-      <x>558</x>
-      <y>171</y>
-      <w>117</w>
-      <h>72</h>
+      <x>736</x>
+      <y>344</y>
+      <w>104</w>
+      <h>64</h>
     </coordinates>
     <panel_attributes>day/hour/
 minute diffs
@@ -654,16 +622,27 @@ minute diffs
     <additional_attributes/>
   </element>
   <element>
-    <type>com.umlet.element.custom.Systemborder</type>
+    <type>com.baselet.element.old.element.Systemborder</type>
     <coordinates>
-      <x>342</x>
-      <y>261</y>
-      <w>1035</w>
-      <h>513</h>
+      <x>544</x>
+      <y>424</y>
+      <w>920</w>
+      <h>456</h>
     </coordinates>
     <panel_attributes>topcenter:osmaxx
 fg=gray
 </panel_attributes>
     <additional_attributes/>
+  </element>
+  <element>
+    <type>com.baselet.element.old.element.Relation</type>
+    <coordinates>
+      <x>864</x>
+      <y>472</y>
+      <w>192</w>
+      <h>128</h>
+    </coordinates>
+    <panel_attributes>lt=&lt;-</panel_attributes>
+    <additional_attributes>176;24;24;24;24;112</additional_attributes>
   </element>
 </diagram>
