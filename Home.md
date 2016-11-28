@@ -1,1 +1,3 @@
-# Welcome to the osmaxx wiki!
+# OSMaxx Wiki
+
+See the pages to the right.
