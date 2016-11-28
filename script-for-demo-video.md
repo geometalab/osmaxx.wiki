@@ -56,3 +56,17 @@ Show the confirmation email
 
 ![mail](https://cloud.githubusercontent.com/assets/97746/20671333/3887fc8c-b57d-11e6-9c30-f0f674a2f758.png)
 ![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png)
+
+
+## Scene 1: Exporting a predefined excerpt (e.g. a country)
+
+We begin were we left off in scene 0:
+![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png)
+
+* in the navigation bar, click on "Existing Excerpt / Country"
+
+![screenshot from 2016-11-28 15-33-58](https://cloud.githubusercontent.com/assets/97746/20672031/16be1b9c-b580-11e6-9396-0b37d43d701a.png)
+
+* click on "Gaza Strip"
+
+![screenshot from 2016-11-28 16-00-02](https://cloud.githubusercontent.com/assets/97746/20673034/bd15505c-b583-11e6-8184-b3c932a6de70.png)
