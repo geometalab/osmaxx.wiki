@@ -70,3 +70,37 @@ We begin were we left off in scene 0:
 * click on "Gaza Strip"
 
 ![screenshot from 2016-11-28 16-00-02](https://cloud.githubusercontent.com/assets/97746/20673034/bd15505c-b583-11e6-8184-b3c932a6de70.png)
+
+* enter `ecu` into the "Filter by name" input field
+
+![screenshot from 2016-11-28 16-07-22](https://cloud.githubusercontent.com/assets/97746/20673285/ceba9762-b584-11e6-940a-59b7f77ca91b.png)
+
+* click "Northern_Ecuador"
+
+![screenshot from 2016-11-28 16-09-02](https://cloud.githubusercontent.com/assets/97746/20673345/04bb1f8a-b585-11e6-85a0-58d283ad5631.png)
+
+* click "Ecuador" (in the "Countries & administrative areas" section)
+
+![screenshot from 2016-11-28 16-10-07](https://cloud.githubusercontent.com/assets/97746/20673370/2442f5c6-b585-11e6-9323-b68136d5dda3.png)
+
+* tick some formats
+* open the coordinate system dropdown, hover over the entries, but leave the setting at the default "WGS 84"
+* open the detail level dropdown, hover over the entries, but leave the setting at the default "Full detail"
+* click "submit"
+
+![screenshot from 2016-11-28 16-14-10](https://cloud.githubusercontent.com/assets/97746/20673530/ba8224da-b585-11e6-8712-7ef712488189.png)
+![screenshot from 2016-11-28 16-14-45](https://cloud.githubusercontent.com/assets/97746/20673552/caecdf0e-b585-11e6-9e91-1dff733fea4f.png)
+
+***
+---------------- fast forward -----------------------
+***
+
+![screenshot from 2016-11-28 16-53-23](https://cloud.githubusercontent.com/assets/97746/20675135/9044aa8e-b58b-11e6-9a1e-660a12d6b1f3.png)
+
+***
+---------------- even longer fast forward (~ 40 Min.) -----------------------
+***
+
+(TBD: show the notification mail here?)
+
+![screenshot from 2016-11-28 16-53-57](https://cloud.githubusercontent.com/assets/97746/20675141/945cb2ce-b58b-11e6-938f-e481774fe4a4.png)
