@@ -3,7 +3,7 @@
 * log into osm.org as `geometalab` and tell the browser to never remember credentials on this page (so that we can visibly type in the credentials when recording the scene below and so we aren't propted whether to save them again)
   * log out of osm.org
 * log in as an administrator to osmaxx.hsr.ch
-  * delete user `geometalab`
+  * delete user `geometalab` (if it exists)
 
 
 # Script
