@@ -103,6 +103,7 @@ We begin were we left off in video 0:
      
      > Symbology Data for ArcGIS is **not** included in the exports. Get it from here.
      
+     and
      > Our ArcGIS sample symbology requires the OSMaxx symbol font to be installed. Download it from here.
 * go to the location of the downloaded export and unpack the ZIP archive
 * in the unpacked file structure, navigate to the QGIS symbology files (`.../symbology/QGIS/`) and double-click the `OSMaxx_M1.qgs` file to open it in QGIS
