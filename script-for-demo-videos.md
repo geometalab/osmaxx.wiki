@@ -91,3 +91,18 @@ We begin were we left off in video 0:
 * open the coordinate system dropdown, hover over the entries, but leave the setting at the default "WGS 84"
 * open the detail level dropdown, hover over the entries, but leave the setting at the default "Full detail"
 * click "submit"
+
+
+## Video 3: Download and use OSMaxx data
+
+* click on "My Exports"
+* Download the ZIP archive for a GIS format (= not Garmin) from the Basel export from the previous video
+* click on "Additional Downloads"
+* Point out download links for ArcGIS master files and for the symbol font. (Maybe with arrows?)
+   * caption suggestion:
+     
+     > Symbology Data for ArcGIS is **not** included in the exports. Get it from here.
+     
+     > Our ArcGIS sample symbology requires the OSMaxx symbol font to be installed. Download it from here.
+* go to the location of the downloaded export and unpack the ZIP archive
+* in the unpacked file structure, navigate to the QGIS symbology files (`.../symbology/QGIS/`) and double-click the `OSMaxx_M1.qgs` file to open it in QGIS
