@@ -67,14 +67,14 @@ We begin were we left off in video 0:
 ***
 ---------------- fast forward -----------------------
 ***
-<!-- ![screenshot from 2016-11-28 16-53-23](https://cloud.githubusercontent.com/assets/97746/20675135/9044aa8e-b58b-11e6-9a1e-660a12d6b1f3.png) -->
+![screenshot from 2016-11-28 16-53-23](https://cloud.githubusercontent.com/assets/97746/20675135/9044aa8e-b58b-11e6-9a1e-660a12d6b1f3.png)
 
 ***
 ---------------- even longer fast forward (~ 40 Min.) -----------------------
 ***
 (TBD: show the notification mail here?)
 
-<!-- ![screenshot from 2016-11-28 16-53-57](https://cloud.githubusercontent.com/assets/97746/20675141/945cb2ce-b58b-11e6-938f-e481774fe4a4.png) -->
+![screenshot from 2016-11-28 16-53-57](https://cloud.githubusercontent.com/assets/97746/20675141/945cb2ce-b58b-11e6-938f-e481774fe4a4.png)
 
 
 ## Video 2: Define (draw) & export a new excerpt
