@@ -104,3 +104,19 @@ We begin were we left off in video 0:
 (TBD: show the notification mail here?)
 
 ![screenshot from 2016-11-28 16-53-57](https://cloud.githubusercontent.com/assets/97746/20675141/945cb2ce-b58b-11e6-938f-e481774fe4a4.png)
+
+
+## Video 2: Define (draw) & export a new excerpt
+
+* click on the "New Excerpt" button in the navigation bar
+* zoom in to the "Dreiländereck" at Basel
+* using the freehand tool (pentagon icon), draw a shape containing Basel and its suburbs, incl. the EuroAirport
+* once finished, edit the shape a bit and "save" it
+* delete the shape and "save" the deletion
+* use the "Select current extent" feature
+* edit the shape a bit and "save" it
+* type `Basel and surroundings` into the 'Name' field
+* select some export formats
+* open the coordinate system dropdown, hover over the entries, but leave the setting at the default "WGS 84"
+* open the detail level dropdown, hover over the entries, but leave the setting at the default "Full detail"
+* click "submit"
