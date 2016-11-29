@@ -1,6 +1,6 @@
 ## Preparation:
 
-* log into osm.org as `geometalab` and tell the browser to never remember credentials on this page (so that we can visibly type in the credentials when recording the scene below and so we aren't propted whether to save them again)
+* log into osm.org as `geometalab` and tell the browser to never remember credentials on this page (so that we can visibly type in the credentials when recording the video below and so we aren't propted whether to save them again)
   * log out of osm.org
 * log in as an administrator to osmaxx.hsr.ch
   * delete user `geometalab` (if it exists)
@@ -8,7 +8,7 @@
 
 # Script
 
-## Scene 0: Log in to OSMaxx for the first time (with an existing OpenStreetMap account)
+## Video 0: Log in to OSMaxx for the first time (with an existing OpenStreetMap account)
 
 Start with a browser open on a blank page (about:blank)
 ![screenshot from 2016-11-28 14-26-52](https://cloud.githubusercontent.com/assets/97746/20669900/ce000e0a-b576-11e6-8ebf-97239f540ab4.png)
@@ -58,9 +58,9 @@ Show the confirmation email
 ![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png)
 
 
-## Scene 1: Exporting a predefined excerpt (e.g. a country)
+## Video 1: Exporting a predefined excerpt (e.g. a country)
 
-We begin were we left off in scene 0:
+We begin were we left off in video 0:
 ![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png)
 
 * in the navigation bar, click on "Existing Excerpt / Country"
