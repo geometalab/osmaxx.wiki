@@ -107,3 +107,8 @@ We begin were we left off in scene 0:
      > Our ArcGIS sample symbology requires the OSMaxx symbol font to be installed. Download it from here.
 * go to the location of the downloaded export and unpack the ZIP archive
 * in the unpacked file structure, navigate to the QGIS symbology files (`.../symbology/QGIS/`) and double-click the `OSMaxx_M1.qgs` file to open it in QGIS
+* Wait until the file has been loaded (progress bar reaches right end and starts oscillating). (You don't need to wait until the rendering is complete and the progress bar stops oscillating.)
+* Change scale to 1:2500, using the input field at the bottom
+* If no housenumbers are in view, pan to an area with housenumbers
+* Turn housenumbers off (untick rule in labels for layer `address_p`)
+* Change the width or color of one of the visible road types.
