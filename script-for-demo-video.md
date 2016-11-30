@@ -8,7 +8,7 @@
 
 # Script
 
-## Video 0: Log in to OSMaxx for the first time (with an existing OpenStreetMap account)
+## Scene 0: Log in to OSMaxx for the first time (with an existing OpenStreetMap account)
 
 Start with a browser open on a blank page (about:blank)
 <!-- ![screenshot from 2016-11-28 14-26-52](https://cloud.githubusercontent.com/assets/97746/20669900/ce000e0a-b576-11e6-8ebf-97239f540ab4.png) -->
@@ -42,9 +42,9 @@ Show the confirmation email
 <!-- ![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png) -->
 
 
-## Video 1: Exporting a predefined excerpt (e.g. a country)
+## Scene 1: Exporting a predefined excerpt (e.g. a country)
 
-We begin were we left off in video 0:
+We begin were we left off in scene 0:
 <!-- ![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png) -->
 
 * in the navigation bar, click on "Existing Excerpt / Country"
@@ -77,7 +77,7 @@ We begin were we left off in video 0:
 ![screenshot from 2016-11-28 16-53-57](https://cloud.githubusercontent.com/assets/97746/20675141/945cb2ce-b58b-11e6-938f-e481774fe4a4.png)
 
 
-## Video 2: Define (draw) & export a new excerpt
+## Scene 2: Define (draw) & export a new excerpt
 
 * click on the "New Excerpt" button in the navigation bar
 * zoom in to the "Dreiländereck" at Basel
@@ -93,10 +93,10 @@ We begin were we left off in video 0:
 * click "submit"
 
 
-## Video 3: Download and use OSMaxx data
+## Scene 3: Download and use OSMaxx data
 
 * click on "My Exports"
-* Download the ZIP archive for a GIS format (= not Garmin) from the Basel export from the previous video
+* Download the ZIP archive for a GIS format (= not Garmin) from the Basel export from the previous scene
 * click on "Additional Downloads"
 * Point out download links for ArcGIS master files and for the symbol font. (Maybe with arrows?)
    * caption suggestion:
