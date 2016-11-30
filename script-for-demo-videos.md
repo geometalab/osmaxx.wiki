@@ -70,7 +70,7 @@ We begin were we left off in video 0:
 ![screenshot from 2016-11-28 16-53-23](https://cloud.githubusercontent.com/assets/97746/20675135/9044aa8e-b58b-11e6-9a1e-660a12d6b1f3.png)
 
 ***
----------------- even longer fast forward (~ 40 Min.) -----------------------
+---------------- even longer fast forward (i.e., skip the ~ 40 Min. of waiting time) -----------------------
 ***
 (TBD: show the notification mail here?)
 
