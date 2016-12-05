@@ -8,6 +8,8 @@
 
 # Script
 
+Note: Intro/outro-Template etc. http://wiki.hsr.ch/StefanKeller/wiki.cgi?Youtube_Channel_IFS
+
 ## Scene 0: Log in to OSMaxx for the first time (with an existing OpenStreetMap account)
 
 Start with a browser open on a blank page (about:blank)
