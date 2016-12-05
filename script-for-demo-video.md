@@ -10,7 +10,9 @@
 
 Note: Intro/outro-Template etc. http://wiki.hsr.ch/StefanKeller/wiki.cgi?Youtube_Channel_IFS
 
-## Scene 0: Log in to OSMaxx for the first time (with an existing OpenStreetMap account)
+## Video 1: Using the OSMaxx website and service
+
+### Scene 0: Log in to OSMaxx for the first time (with an existing OpenStreetMap account)
 
 Start with a browser open on a blank page (about:blank)
 <!-- ![screenshot from 2016-11-28 14-26-52](https://cloud.githubusercontent.com/assets/97746/20669900/ce000e0a-b576-11e6-8ebf-97239f540ab4.png) -->
@@ -44,7 +46,7 @@ Show the confirmation email
 <!-- ![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png) -->
 
 
-## Scene 1: Exporting a predefined excerpt (e.g. a country)
+### Scene 1: Exporting a predefined excerpt (e.g. a country)
 
 We begin were we left off in scene 0:
 <!-- ![screenshot from 2016-11-28 15-16-48](https://cloud.githubusercontent.com/assets/97746/20671451/b72cdba2-b57d-11e6-84e9-7d3e4fef1be7.png) -->
@@ -79,7 +81,7 @@ We begin were we left off in scene 0:
 ![screenshot from 2016-11-28 16-53-57](https://cloud.githubusercontent.com/assets/97746/20675141/945cb2ce-b58b-11e6-938f-e481774fe4a4.png)
 
 
-## Scene 2: Define (draw) & export a new excerpt
+### Scene 2: Define (draw) & export a new excerpt
 
 * click on the "New Excerpt" button in the navigation bar
 * zoom in to the "Dreiländereck" at Basel
@@ -95,22 +97,40 @@ We begin were we left off in scene 0:
 * click "submit"
 
 
-## Scene 3: Download and use OSMaxx data
+### Scene 3: Download and OSMaxx data and display it in QGIS
 
 * click on "My Exports"
 * Download the ZIP archive for a GIS format (= not Garmin) from the Basel export from the previous scene
-* click on "Additional Downloads"
-* Point out download links for ArcGIS master files and for the symbol font. (Maybe with arrows?)
-   * caption suggestion:
-     
-     > Symbology Data for ArcGIS is **not** included in the exports. Get it from here.
-     
-     and
-     > Our ArcGIS sample symbology requires the OSMaxx symbol font to be installed. Download it from here.
 * go to the location of the downloaded export and unpack the ZIP archive
+* in the unpacked file structure, navigate to the QGIS symbology files (`.../symbology/QGIS/`) and double-click the `OSMaxx_M1.qgs` file to open it in QGIS
+* Wait until the file has been loaded
+* Caption:
+    
+    > Now you can
+    > - print a map
+    > - analyze the OSM data in QGIS
+    > - edit the data or augment the OSM data with your own data
+* if possible, link to the following two videos
+
+## Video 2: Make adaptions to the Symbology in QGIS
+
+* go to the location of the downloaded "Basel" export and unpack the ZIP archive
 * in the unpacked file structure, navigate to the QGIS symbology files (`.../symbology/QGIS/`) and double-click the `OSMaxx_M1.qgs` file to open it in QGIS
 * Wait until the file has been loaded (progress bar reaches right end and starts oscillating). (You don't need to wait until the rendering is complete and the progress bar stops oscillating.)
 * Change scale to 1:2500, using the input field at the bottom
 * If no housenumbers are in view, pan to an area with housenumbers
 * Turn housenumbers off (untick rule in labels for layer `address_p`)
 * Change the width or color of one of the visible road types.
+* Caption
+    > OSMaxx layers are normal QGIS layers. See others' videos or http://qgis.org/en/docs/ for what you can do with those.
+
+## Video 3: Download and OSMaxx data and display it in ArcGis
+
+* On the OSMaxx website, click on "My Exports"
+* Download the ZIP archive for a GIS format (= not Garmin) from the Basel export from video 1
+* click on "Additional Downloads"
+* Download the ArcGIS master files and for the symbol font
+* Install the OSMaxx symbol font in Windows
+* Unpack the master files ZIP archive
+* go to the location of the downloaded export and unpack the Basel ZIP archive
+* Open the MasterMDX file for scale M1 with the Basel data
