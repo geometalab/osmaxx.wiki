@@ -1,7 +1,7 @@
 # General 
 
 ## Q: Is OSMaxx free and is there a premium plan?
-Yes, OSMaxx get's you **free access** to OpenStreetMap (OSM) data given you grant access with your OpenStreetMap account. And yes, there's a **premium plan** which costs CHF 100.- per year. Premium users get prioritized processing and mail support. Users can make a request by a mail to info@geometalab.ch to get a premium user plan. 
+Yes, OSMaxx get's you **free access** to OpenStreetMap (OSM) data given you grant access with your OpenStreetMap account. And yes, there's a **premium plan** which costs CHF 100.- per year. Premium users get prioritized processing (in case of heavy load) as well as mail support. Users can make a request by a mail to **geometalab(at)hsr.ch** to get a premium plan. 
 
 ## Q: How long does it take to process an export?
 The processong of an export takes from 10 minutes to few hours. This is depending on size of the export and the work load of other processes a well as the internal resource limitations (in fact, it's already a 'fat' server we're using). Users get mail (if provided) when processing is finished. Note that we're not throttling processing ot free users exports - OSMaxx is just in heavy demand!
