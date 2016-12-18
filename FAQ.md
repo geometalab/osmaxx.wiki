@@ -15,8 +15,8 @@ We don't know of any web application which is as sophisticated as OSMaxx. But lo
 
 # Data Related 
 
-## Q: What do you meand by 2.5D?
-OSM is "data driven" vector data with a topological geometry model. There's no wireframe but attributes like the height of a building, the building-levels or the roof type and orientation of a building.
+## Q: What do you mean by 2.5D?
+OSM data is 2D data accompanied with additional height and/or spatial shape and material information. OSM is "data driven" vector data with a topological geometry model. There's no wireframe but there are attributes like the height of a building, the building-levels or the roof type and orientation of a building.
 
 ## Q: What typical other map data is missing in OSMaxx?
 * No digtial terrain model data. That could come from a separate data source.
