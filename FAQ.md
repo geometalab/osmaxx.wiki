@@ -1,10 +1,19 @@
 # General 
 
+## Q: Is OSMaxx free and is there a premium user plan?
+Yes, OSMaxx get's you **free access** to OpenStreetMap (OSM) data given you grant access with your OpenStreetMap account. And yes, there's a **premium user plan** which costs CHF 100.- per year. Premium users get prioritized processing and mail support. Users can make a request by a mail to info@geometalab.ch to get a premium user plan. 
+
+## Q: How long does it take to process an export?
+The processong of an export takes from 20 minutes to few hours. This is depending on the work load of other processes and resource limitations at server hardware side (in fact, it's already a 'fat' server we're using). Users get mail (if provided) when processing is finished.
+
+## Q: How up-to-date is the OpenStreetMap data exported?
+There's an update cycle of about one day at OSMaxx backend. 
+
 ## Q: Are there alternatives to OSMaxx?
 Yes, see [OSM Wiki](https://wiki.openstreetmap.org/wiki/Processed_data_providers).
 
-## Q: How long does it take to process?
-From 20 minutes to hours - depending on the work load of other processes. Users get mail when processing is finished.
+
+# Data Related 
 
 ## Q: What do you meand by 2.5D?
 OSM is "data driven" vector data with a topological geometry model. There's no wireframe but attributes like the height of a building, the building-levels or the roof type and orientation of a building.
@@ -18,6 +27,12 @@ OSM is "data driven" vector data with a topological geometry model. There's no w
 * The download data size is restricted to ~700 MB.
 * No geocoding: There's table address_p which contains housenumber attribute and mostly street name. But geocoding (and routing) is much more than that. See our project [OSMNames](http://osmnames.org/). There's limited possibility to collect all name tags in order to ge a geoname search.
 * No routing (except Garmin format): Routing (and geocoding) requires much more sophisticated processing of OSM data. In the meantime use Garmin format or look e.g. at project OSRM.
-
-## Q: What are the underlying limitations of OSMaxx?
 * No editing: Editing means reading the whole information about an entity/object and conserving the original data structure and information. That's not the case in OSMaxx since it's goal (and unique selling point) is to restructure the OSM data in order to make it manageable by GIS systems.
+* For bugs, known issues see the [OSMaxx Issues page here](https://github.com/geometalab/osmaxx/issues).
+
+
+# Developers
+
+## Q: Is there any public API for OSMaxx?
+* No. We're open for any proposals, pull request or funding.
+
