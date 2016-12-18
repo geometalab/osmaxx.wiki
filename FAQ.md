@@ -4,13 +4,13 @@
 Yes, OSMaxx get's you **free access** to OpenStreetMap (OSM) data given you grant access with your OpenStreetMap account. And yes, there's a **premium user plan** which costs CHF 100.- per year. Premium users get prioritized processing and mail support. Users can make a request by a mail to info@geometalab.ch to get a premium user plan. 
 
 ## Q: How long does it take to process an export?
-The processong of an export takes from 20 minutes to few hours. This is depending on the work load of other processes and resource limitations at server hardware side (in fact, it's already a 'fat' server we're using). Users get mail (if provided) when processing is finished.
+The processong of an export takes from 10 minutes to few hours. This is depending on size of the export and the work load of other processes a well as the internal resource limitations (in fact, it's already a 'fat' server we're using). Users get mail (if provided) when processing is finished.
 
 ## Q: How up-to-date is the OpenStreetMap data exported?
-There's an update cycle of about one day at OSMaxx backend. 
+There's an update cycle of about one day at OSMaxx backend. There's following hint for GIS users: There's an "lastchange" on every table (layer/feature class). So 1. Open data set e.g. in QGIS/ArcGIS, 2. Choose e.g. table "road_l" (or "poi_p"), 3. Open "Attribute Table", 4. Sort according to "lastchange" descending. Now the most recent entry apears on top.
 
 ## Q: Are there alternatives to OSMaxx?
-Yes, see [OSM Wiki](https://wiki.openstreetmap.org/wiki/Processed_data_providers).
+We don't know of any web application which is as sophisticated as OSMaxx. But look yourself at following web page [OSM Wiki](https://wiki.openstreetmap.org/wiki/Processed_data_providers).
 
 
 # Data Related 
